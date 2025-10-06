@@ -1,0 +1,32 @@
+[ELIGIBLE]
+Congratulations, your loan application has been assessed as eligible. This outcome is based on strong positive indicators in your profile. The following sections provide more context on the key factors that contributed to this positive decision.
+
+[NOT_ELIGIBLE]
+After careful review, we have determined that the application is not eligible at this time. This decision is due to one or more critical risk factors identified in your financial profile. Please review the specific reasons outlined below to understand the key areas for improvement.
+
+[REQUIRES_FURTHER_REVIEW]
+Your application requires further manual review. This status means that while your profile has several positive aspects, there are also areas of moderate concern. A loan officer will need to conduct a more detailed assessment. See the relevant points below for more information.
+
+[HIGH_RISK_DTI]
+Reason: High Debt-to-Income (DTI) Ratio. Your DTI ratio is above the recommended threshold. This is a significant risk factor, as it suggests that a large portion of your income is already committed to existing debt, leaving little room for a new loan payment. Reducing existing debt is the most effective way to improve this metric.
+
+[MODERATE_RISK_DTI]
+Observation: Moderate Debt-to-Income (DTI) Ratio. Your DTI ratio is in a borderline range. While not a primary reason for denial on its own, it reduces your capacity for new debt and is considered a moderate risk factor, especially when combined with other concerns.
+
+[HIGH_RISK_CREDIT]
+Reason: Significant Credit History Concerns. A low credit score, recent delinquencies, or other major negative events in your credit history are serious risk indicators. These suggest a past difficulty in managing debt, which makes approving new credit challenging.
+
+[VERY_HIGH_RISK_CREDIT]
+Reason: Major Credit Issues Detected. A history of bankruptcy or other severe credit events represents a very high risk. Lenders typically require a significant period of clean credit history following such an event before approving new loans.
+
+[MODERATE_RISK_CREDIT]
+Observation: Fair or Limited Credit History. Your credit score or history is in a range that presents a moderate risk. This could be due to a short credit history or minor past issues. It is often a deciding factor when other aspects of the application are also borderline.
+
+[HIGH_RISK_INCOME]
+Reason: Unstable or Insufficient Income. The income information provided does not meet the stability or sufficiency requirements for the requested loan amount. Lenders need to see a consistent and reliable income stream to ensure the loan can be repaid.
+
+[LESS_STABLE_EMPLOYMENT]
+Observation: Less Stable Employment History. A short time in your current employment (typically less than two years) can be a concern, as it makes it harder to project long-term income stability.
+
+[HIGH_RISK_DOWN_PAYMENT]
+Reason: Insufficient Down Payment or Reserves. The provided down payment and/or cash reserves are below the required amount for this loan. Sufficient reserves are necessary to cover closing costs and handle unexpected expenses without jeopardizing loan payments.
